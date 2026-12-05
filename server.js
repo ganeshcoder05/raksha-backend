@@ -34,7 +34,7 @@ app.use((err, req, res, next) => {
   res.status(err.status || 500).json({ error: err.message || 'Internal server error' })
 })
 
-const PORT = process.env.PORT || 5000
+const PORT = process.env.PORT || 5002
 const server = http.createServer(app)
 
 initSocket(server)
