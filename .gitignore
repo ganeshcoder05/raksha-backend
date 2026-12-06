@@ -1,2 +1,6 @@
 node_modules/
 .env
+<<<<<<< HEAD
+=======
+
+>>>>>>> 81be8f4 (Fix exposed MongoDB credentials)
